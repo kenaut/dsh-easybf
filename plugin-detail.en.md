@@ -17,11 +17,11 @@ An iOS 26-style liquid glass theme for DeepSeek Harness, with a local image wall
 ## Install
 
 ```sh
-dsh plugin --profile desktop add dsh-easybf
+dsh plugin --profile desktop add github:kenaut/dsh-easybf
 # or
-dsh plugin --profile web add dsh-easybf
+dsh plugin --profile web add github:kenaut/dsh-easybf
 ```
 
-Open **Settings → Liquid Glass** after installing.
+Open **Settings → Liquid Glass** after installing. Once an npm release is available, `dsh plugin --profile desktop add dsh-easybf` also works.
 
 Source and full documentation: [GitHub repository](https://github.com/kenaut/dsh-easybf). Chinese README: [README.md](https://github.com/kenaut/dsh-easybf/blob/main/README.md).

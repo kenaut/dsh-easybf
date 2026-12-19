@@ -26,18 +26,18 @@ Requires a DeepSeek Harness version matching `engines.dsh`:
 ^0.2.1-rc.1 || ^0.2.2-rc.1 || ^0.3.0-rc.1
 ```
 
-Install from npm into the desktop or web profile:
-
-```sh
-dsh plugin --profile desktop add dsh-easybf
-# or
-dsh plugin --profile web add dsh-easybf
-```
-
-Before the npm release is available, install from GitHub:
+Install directly from GitHub (no npm publication required):
 
 ```sh
 dsh plugin --profile desktop add github:kenaut/dsh-easybf
+# or
+dsh plugin --profile web add github:kenaut/dsh-easybf
+```
+
+After an npm release becomes available, the shorter form also works:
+
+```sh
+dsh plugin --profile desktop add dsh-easybf
 ```
 
 Open **Settings → Liquid Glass** after installing.

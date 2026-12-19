@@ -26,18 +26,18 @@
 ^0.2.1-rc.1 || ^0.2.2-rc.1 || ^0.3.0-rc.1
 ```
 
-从 npm 安装到桌面端或 Web profile：
-
-```sh
-dsh plugin --profile desktop add dsh-easybf
-# 或
-dsh plugin --profile web add dsh-easybf
-```
-
-在 npm 版本可用之前，也可以直接从 GitHub 安装：
+当前可直接从 GitHub 安装（无需 npm）：
 
 ```sh
 dsh plugin --profile desktop add github:kenaut/dsh-easybf
+# 或
+dsh plugin --profile web add github:kenaut/dsh-easybf
+```
+
+如果之后发布了 npm 包，也可以改用：
+
+```sh
+dsh plugin --profile desktop add dsh-easybf
 ```
 
 安装后打开 **设置 → 液态玻璃**。

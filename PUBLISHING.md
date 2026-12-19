@@ -1,6 +1,12 @@
 # 发布与上架
 
-本仓库已经具备发布到 npm 和提交到 DSH 插件市场（awesome-dsh-plugin）所需的文件。下面的步骤需要仓库所有者本人执行；准备仓库时**没有**代替执行 npm 发布、GitHub 推送或市场 PR。
+本仓库已经具备发布到 DSH 插件市场（awesome-dsh-plugin）所需的文件。市场收录不要求 npm 发布，可以直接通过 GitHub 源安装和上架。下面保留 GitHub 推送、可选的 npm 发布以及市场 PR 的完整步骤，便于后续发版。
+
+## 当前状态
+
+- GitHub 仓库已公开并推送到 `main`，已添加 `dsh-plugin` topic。
+- 市场收录 PR 已提交：[awesome-dsh-plugin#24746](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/24746)。
+- npm 尚未发布。npm 发布要求账号启用 2FA，或使用带 Bypass 2FA 权限的 granular access token；不发布 npm 不影响市场收录。
 
 ## 已准备好的内容
 
@@ -22,7 +28,9 @@
 3. 市场收录要求仓库创建满 1 天；刚创建仓库时 CI 会等待这一条。
 4. 确保 `assets/icon-256.png` 出现在 `main` 分支，市场条目的图标链接指向它。
 
-## 2. 发布到 npm
+## 2. 发布到 npm（可选）
+
+> 市场收录不依赖 npm。npm 要求发布新包时账号启用 2FA，或使用带 Bypass 2FA 权限的 granular access token；如果当前无法配置，可跳过本节，继续使用 GitHub 源安装。
 
 ```sh
 cd /home/web/repos/dsh-easybf
@@ -48,7 +56,7 @@ npm publish
 
 ## 3. 提交插件市场收录
 
-市场内容来自 [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)：
+市场内容来自 [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)。本次投稿已通过 [PR #24746](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/24746) 提交；以下是完整流程，便于后续更新或重新提交：
 
 1. Fork 该仓库。
 2. 把本仓库的 `market/kenaut__dsh-easybf.yml` 复制为上游的 `data/plugins/kenaut__dsh-easybf.yml`。

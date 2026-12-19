@@ -17,11 +17,11 @@
 ## 安装
 
 ```sh
-dsh plugin --profile desktop add dsh-easybf
+dsh plugin --profile desktop add github:kenaut/dsh-easybf
 # 或
-dsh plugin --profile web add dsh-easybf
+dsh plugin --profile web add github:kenaut/dsh-easybf
 ```
 
-安装后打开 **设置 → 液态玻璃**。
+安装后打开 **设置 → 液态玻璃**。npm 发布后也可改用 `dsh plugin --profile desktop add dsh-easybf`。
 
 源码与完整说明见 [GitHub 仓库](https://github.com/kenaut/dsh-easybf)；英文说明见 [README.en.md](https://github.com/kenaut/dsh-easybf/blob/main/README.en.md)。
