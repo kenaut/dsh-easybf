@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "iOS 26 液态玻璃",
+    "description": "为 Harness 界面提供 iOS 26 液态玻璃风格主题，支持选择本地图片作为壁纸，并可调节壁纸模糊度、壁纸不透明度和玻璃面板不透明度。",
+    "detail": "plugin-detail.zh.md"
+  }
+}

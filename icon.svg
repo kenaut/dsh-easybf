@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="lg-bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D6E9FF"/>
+      <stop offset=".52" stop-color="#EBD8FF"/>
+      <stop offset="1" stop-color="#C2F2FF"/>
+    </linearGradient>
+    <linearGradient id="lg-pane" x1="14" y1="12" x2="50" y2="54" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity=".92"/>
+      <stop offset=".5" stop-color="#FFFFFF" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity=".56"/>
+    </linearGradient>
+    <radialGradient id="lg-orb" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(46 18) rotate(90) scale(14)">
+      <stop stop-color="#FF9BE2" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#FF9BE2" stop-opacity=".2"/>
+    </radialGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="17" fill="url(#lg-bg)"/>
+  <circle cx="46" cy="18" r="12" fill="url(#lg-orb)"/>
+  <circle cx="16" cy="48" r="10" fill="#74D8FF" opacity=".35"/>
+  <rect x="11" y="11" width="42" height="42" rx="14" fill="url(#lg-pane)" stroke="#FFFFFF" stroke-opacity=".85" stroke-width="1.5"/>
+  <path d="M20 30c2.4-7.2 8.4-11 16-11.6" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" opacity=".9"/>
+  <path d="M43 36c-1 6.2-5.6 10.2-11.6 11.4" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity=".55"/>
+</svg>

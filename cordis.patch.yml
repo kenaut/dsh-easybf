@@ -1,0 +1,5 @@
+# dsh-easybf — iOS 26 Liquid Glass bundle patch.
+# Inserts one Host row; the Client half owns the theme, wallpaper, and settings page.
+- insert:
+    - id: dsh-easybf
+      name: dsh-easybf

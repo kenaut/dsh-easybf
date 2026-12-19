@@ -1,0 +1,73 @@
+{
+  "name": "dsh-easybf",
+  "version": "1.0.0",
+  "description": "iOS 26-style liquid glass theme for DeepSeek Harness with a local image wallpaper picker and adjustable wallpaper blur, wallpaper opacity, and glass panel opacity.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "plugin-detail.zh.md",
+    "plugin-detail.en.md",
+    "CHANGELOG.md",
+    "PUBLISHING.md",
+    "LICENSE",
+    "scripts/check.mjs"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "theme",
+    "liquid-glass",
+    "wallpaper",
+    "ios26"
+  ],
+  "author": "kenaut",
+  "license": "MIT",
+  "homepage": "https://github.com/kenaut/dsh-easybf#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kenaut/dsh-easybf.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kenaut/dsh-easybf/issues"
+  },
+  "engines": {
+    "node": ">=22.12.0",
+    "dsh": "^0.2.1-rc.1 || ^0.2.2-rc.1 || ^0.3.0-rc.1"
+  },
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "test": "node scripts/check.mjs",
+    "prepack": "node scripts/check.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-theme",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}
